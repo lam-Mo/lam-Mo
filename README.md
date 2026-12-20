@@ -6,6 +6,8 @@
 
 <img src="assets/mo-intro.gif" alt="Hey, I'm Moe! — You're Moe?" width="420" />
 
+<sub>🔊 <a href="assets/mo-intro.mp3">اسمع المقطع (MP3)</a> · <a href="assets/mo-intro.mp4">شاهد الفيديو (MP4)</a></sub>
+
 ### Hey, I'm Mo 👋
 **APIs · Plugins · AI Agents**
 
