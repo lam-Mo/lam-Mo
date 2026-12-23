@@ -22,16 +22,6 @@ I build open-source tools that make APIs and AI agents simpler — started with 
 - **[bmo-format](https://github.com/lam-Mo/bmo-format)** — BMO binary document format, reference implementations, and conformance tools.
 - **[BMO-by-Bemora](https://github.com/lam-Mo/BMO-by-Bemora)** — BMO desktop pet built with Godot 4.3.
 
-## 🏅 Google Developer Program
-
-[![Google Developer Profile](https://img.shields.io/badge/Google_Developer_Profile-View-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://developers.google.com/profile/u/ahmed12ahmed12222)
-
-Real badges earned on my Google Developer Profile:
-
-- **Chrome DevTools User**
-- **DOM Detective**
-- **Google Developer Group discovery**
-
 ## 🔗 Connect
 
 - 🌐 [bmo.iammo.dev](https://bmo.iammo.dev)
